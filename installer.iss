@@ -8,12 +8,12 @@
 [Setup]
 AppId={{8F3A2B1C-4D5E-4F60-9A7B-1C2D3E4F5A6B}
 AppName=Quick Scaler
-AppVersion=1.2
+AppVersion=1.2.1
 AppPublisher=Quick Scaler
 DefaultDirName={autopf}\QuickScaler
 DefaultGroupName=Quick Scaler
 OutputDir=Output
-OutputBaseFilename=QuickScaler_Setup_1.2
+OutputBaseFilename=QuickScaler_Setup_1.2.1
 SetupIconFile=Assets\QuickScaler.ico
 Compression=lzma
 SolidCompression=yes
